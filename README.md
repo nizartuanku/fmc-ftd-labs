@@ -9,6 +9,12 @@ checklist and troubleshooting notes. All environment-specific values are placeho
 
 > **Use a lab FMC/FTD or a virtual lab, never production.**
 
+## Studying for 300-710 SNCF?
+
+1. Watch the free video course: [Cisco 300-710 SNCF Study Series](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+2. Do the matching lab outline in this repository
+3. Want the complete notes, worked scenarios, CLI checklists and quizzes in one guided path? See the [FMC & FTD Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=labs&utm_content=top)
+
 ## Labs
 
 | Lab | Video | Topic |
