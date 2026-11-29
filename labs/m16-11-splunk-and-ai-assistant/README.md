@@ -1,6 +1,6 @@
 # Lab: Firewall events into Splunk, plus the AI Assistant
 
-Video: [Splunk Integration and AI Assistant for Secure Firewall](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Splunk Integration and AI Assistant for Secure Firewall](https://youtu.be/Cca9u9kD9ms)
 Reference: Cisco Security Cloud App for Splunk User Guide; Cisco TechNote 226077; Cisco Secure Firewall Management Center Administration Guide 7.6,
 "Event Analysis Using External Tools". Check the guide for your exact version.
 

@@ -1,6 +1,6 @@
 # Lab: Send FTD events to Security Analytics and Logging
 
-Video: [Security Analytics and Logging: Sending FTD Events to the Cloud](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Security Analytics and Logging: Sending FTD Events to the Cloud](https://youtu.be/P7xElk1qlU0)
 Reference: Firepower Management Center and Security Analytics and Logging (SaaS) Integration Guide; Cisco Secure Firewall Management Center Administration Guide 7.6,
 "Event Analysis Using External Tools". Check the guide for your exact version.
 

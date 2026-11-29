@@ -1,6 +1,6 @@
 # Lab: Follow one host across every event table
 
-Video: [Analyzing Events in FMC: Connection, Intrusion, Discovery, Unified Events and Network Map](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Analyzing Events in FMC: Connection, Intrusion, Discovery, Unified Events and Network Map](https://youtu.be/Xx0ssKWncIY)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6,
 chapters "Connection and Security-Related Connection Events", "Intrusion Events", "Unified Events" and "Network Map". Check the guide for your exact version.
 

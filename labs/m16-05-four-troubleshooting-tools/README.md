@@ -1,6 +1,6 @@
 # Lab: Four troubleshooting tools, one blocked flow
 
-Video: [Troubleshooting FTD: Packet Capture, Packet Tracer, Firewall Engine Debug and System Support Trace](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Troubleshooting FTD: Packet Capture, Packet Tracer, Firewall Engine Debug and System Support Trace](https://youtu.be/q6BDklrlPSo)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6,
 chapter "Troubleshooting"; Cisco TechNotes 212474 and 214572. Check the guide for your exact version.
 

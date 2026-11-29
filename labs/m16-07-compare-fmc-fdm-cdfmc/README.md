@@ -1,6 +1,6 @@
 # Lab: Compare FDM and FMC and write a manager decision table
 
-Video: [FMC vs FDM vs Security Cloud Control: Choosing the Right Firewall Manager](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [FMC vs FDM vs Security Cloud Control: Choosing the Right Firewall Manager](https://youtu.be/2yk17KK4pfY)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6 and Secure Firewall Device Manager Configuration Guide 7.6,
 "Firewall Management Center Overview" and "Getting Started"; Security Cloud Control documentation. Check the guide for your exact version.
 

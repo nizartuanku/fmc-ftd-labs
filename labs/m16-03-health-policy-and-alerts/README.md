@@ -1,6 +1,6 @@
 # Lab: Build a health policy that actually alerts someone
 
-Video: [Health Policies and Health Monitoring in FMC](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Health Policies and Health Monitoring in FMC](https://youtu.be/Ou4fHL3IxPs)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6,
 chapter "Health". Check the guide for your exact version.
 

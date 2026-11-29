@@ -1,6 +1,6 @@
 # Lab: Build a SOC dashboard tab and a scheduled report
 
-Video: [Dashboards and Reports in Secure Firewall Management Center](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Dashboards and Reports in Secure Firewall Management Center](https://youtu.be/3qIyQMW6RJ8)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6,
 chapters "Dashboards" and "Reports". Check the guide for your exact version.
 

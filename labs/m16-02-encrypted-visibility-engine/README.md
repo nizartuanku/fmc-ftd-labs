@@ -1,6 +1,6 @@
 # Lab: Identify client processes in TLS without decrypting
 
-Video: [Encrypted Visibility Engine: Identify Apps in Encrypted Traffic Without Decryption](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Encrypted Visibility Engine: Identify Apps in Encrypted Traffic Without Decryption](https://youtu.be/yUncH-ADcCQ)
 Reference: Cisco Secure Firewall Management Center Device Configuration Guide 7.6,
 chapter "Encrypted Visibility Engine". Check the guide for your exact version.
 

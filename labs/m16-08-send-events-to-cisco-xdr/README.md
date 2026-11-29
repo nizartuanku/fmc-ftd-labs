@@ -1,6 +1,6 @@
 # Lab: Send firewall events to Cisco XDR
 
-Video: [Cisco XDR Integration with Secure Firewall](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Cisco XDR Integration with Secure Firewall](https://youtu.be/tYugcFpQxi8)
 Reference: Cisco Secure Firewall Threat Defense and Cisco XDR Integration Guide; Cisco Secure Firewall Management Center Administration Guide 7.6,
 "Event Analysis Using External Tools". Check the guide for your exact version.
 

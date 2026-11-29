@@ -1,6 +1,6 @@
 # Lab: Turn a correlation rule into an alert
 
-Video: [Correlation Policies: Turning Events into Automated Responses](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Correlation Policies: Turning Events into Automated Responses](https://youtu.be/SV6BjjJ1sqw)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6,
 chapters "Correlation Policies", "Compliance Allow Lists" and "Traffic Profiles". Check the guide for your exact version.
 

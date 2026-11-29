@@ -1,6 +1,6 @@
 # Lab: Quarantine an endpoint through ISE from a correlation rule
 
-Video: [Rapid Threat Containment: From FMC Correlation to ISE Quarantine](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
+Video: [Rapid Threat Containment: From FMC Correlation to ISE Quarantine](https://youtu.be/Cq9xik0YMCE)
 Reference: Cisco Secure Firewall Management Center Administration Guide 7.6,
 chapters "Remediations" and "Correlation Policies". Check the guide for your exact version.
 
