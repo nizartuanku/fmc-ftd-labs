@@ -11,6 +11,8 @@ checklist and troubleshooting notes. All environment-specific values are placeho
 
 ## Studying for 300-710 SNCF?
 
+Start with the [300-710 exam checklist](EXAM-BLUEPRINT.md): every v1.2 exam topic mapped to a lab in this repository.
+
 1. Watch the free video course: [Cisco 300-710 SNCF Study Series](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
 2. Do the matching lab outline in this repository
 3. Want the complete notes, worked scenarios, CLI checklists and quizzes in one guided path? See the [FMC & FTD Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=labs&utm_content=top)
