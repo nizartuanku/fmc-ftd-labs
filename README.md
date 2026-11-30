@@ -13,6 +13,8 @@ checklist and troubleshooting notes. All environment-specific values are placeho
 
 Start with the [300-710 exam checklist](EXAM-BLUEPRINT.md): every v1.2 exam topic mapped to a lab in this repository.
 
+Fixing a live issue instead? Search the [troubleshooting index](TROUBLESHOOTING.md): 341 symptoms with the likely cause and what to check, each linked to its lab.
+
 1. Watch the free video course: [Cisco 300-710 SNCF Study Series](https://www.youtube.com/playlist?list=PLOQcyyK_fdoc)
 2. Do the matching lab outline in this repository
 3. Want the complete notes, worked scenarios, CLI checklists and quizzes in one guided path? See the [FMC & FTD Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=labs&utm_content=top)
