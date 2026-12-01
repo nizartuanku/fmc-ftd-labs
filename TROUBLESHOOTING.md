@@ -5,6 +5,8 @@ read the likely cause, then open the lab to reproduce and verify the fix on lab 
 
 **341 symptoms from 90 labs.** Use your browser's find (Ctrl+F) to search for the error or behavior you see.
 
+**Searchable version:** [hexwardlabs.com/troubleshooting](https://hexwardlabs.com/troubleshooting?src=github#fmc) filters all 416 Cisco FTD, FMC and ISE symptoms as you type.
+
 ## Sections
 
 - [NAT, QoS and platform settings](#nat-qos-and-platform-settings)
