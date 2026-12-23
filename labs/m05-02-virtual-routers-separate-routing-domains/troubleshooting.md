@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| An interface cannot be assigned to the virtual router | It is an EtherChannel member, redundant member or BVI member | Use a supported interface type |
-| The route table looks empty | You ran `show route` for the global router, or used a management-only command | Use `show route vrf <name>` |
-| A routing protocol will not start in the virtual router | User-defined virtual routers support only BGP and OSPFv2 | Use a supported protocol or static routes |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 5.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m05-02).
