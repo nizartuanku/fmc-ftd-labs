@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The device is in routed mode; multicast interfaces are routed, not BVI members.
-- [ ] `show igmp groups`: the test group appears on the receiver interface.
-- [ ] `show pim neighbor`: PIM neighbors present on the source-facing side.
-- [ ] `show mroute`: an entry exists for the group with the expected incoming and outgoing interfaces.
-- [ ] The access control policy allows the stream.
+The verification checklist for this lab is in lesson 5.9 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m05-09).
