@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] `show route`: two default routes with identical metrics while both paths are healthy.
-- [ ] `show sla monitor operational-state`: probes report success for each path.
-- [ ] After a simulated upstream failure, the failed path's route disappears from `show route`.
-- [ ] `packet-tracer ... detailed` for two different flows shows the expected egress interfaces.
-- [ ] No more than 8 interfaces in the zone; each interface in only one zone.
+The verification checklist for this lab is in lesson 5.3 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m05-03).
