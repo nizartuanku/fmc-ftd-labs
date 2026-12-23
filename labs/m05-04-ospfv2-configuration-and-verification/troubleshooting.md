@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| No OSPF neighbor appears | Wrong area, network statement or interface, or the device is not in routed mode | Check mode, area and the interface network |
-| A neighbor is stuck below FULL | Mismatched parameters with the neighbor | Compare timers, area and authentication on both sides |
-| Expected routes are missing | A summary or inter-area filter hides them | Review the summary range and filters |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 5.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m05-04).
