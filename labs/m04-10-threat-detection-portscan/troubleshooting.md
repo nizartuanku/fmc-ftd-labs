@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| No port scan events appear | The device uses Snort 2, the mode is Disable, or the sensitivity is too low for a slow scan | Check the engine, the mode and the sensitivity |
-| An internal scanner keeps getting blocked | It is not on the exclude list | Add it to the exclude list |
-| A blocked host stays blocked | It remains shunned for the configured duration | Release it with the CLI clear command |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 4.10 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m04-10).
