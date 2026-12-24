@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| A blocked indicator still connects | The address is on the Do Not Block list, publishing is paused or the traffic is trusted or bypasses inspection | Check each of those and the observable's own action |
-| The action differs from what you set on the source | The observable carries its own action | Check the observable's action |
-| No incident appears | The Do Not Block list matched first, or publishing has not completed | Wait for publishing and check the Do Not Block list |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 15.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m15-02).

@@ -1,10 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Source status is healthy and updating.
-- [ ] The observable action was confirmed, not assumed from the indicator or source.
-- [ ] Publishing is not paused for the indicator.
-- [ ] The address is not on the Security Intelligence Do Not Block list.
-- [ ] Traffic is allowed, not trusted, so TID can see it.
-- [ ] The incident's Action Taken matches the connection and Security Intelligence events.
+The verification checklist for this lab is in lesson 15.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m15-02).
