@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| No dispositions appear | The cloud connection is down or the license is missing | Check the AMP cloud connection and the license |
-| Detailed analysis reports are not available | The management center is not associated with your Secure Malware Analytics account | Associate the account and allow up to 24 hours |
-| A file stays on a host after a malware verdict | The firewall does not quarantine endpoint files | Use Secure Endpoint policy to quarantine |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 9.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m09-02).
