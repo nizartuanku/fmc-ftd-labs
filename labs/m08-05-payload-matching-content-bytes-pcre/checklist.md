@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The engine version was confirmed before writing the rule.
-- [ ] Every custom rule has at least one strong content match.
-- [ ] Byte operations handle variable offsets instead of a broad regular expression.
-- [ ] PCRE appears only after the content match.
-- [ ] Latency and performance statistics were checked after the rule went live.
+The verification checklist for this lab is in lesson 8.5 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m08-05).
