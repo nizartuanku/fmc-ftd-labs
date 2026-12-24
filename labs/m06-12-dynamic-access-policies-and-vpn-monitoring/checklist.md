@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The Secure Firewall Posture package is uploaded (version 4.6 or later).
-- [ ] DAP records have the intended AAA and endpoint criteria and actions.
-- [ ] The DAP is associated with the RA VPN policy and deployed.
-- [ ] A non-compliant device is denied and a compliant device connects.
-- [ ] `show vpn-sessiondb anyconnect` and the user activity view match the expected results.
+The verification checklist for this lab is in lesson 6.12 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m06-12).
