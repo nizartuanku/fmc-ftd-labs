@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The agent shows as connected in the management center.
-- [ ] Logons on the lab VM produce user-to-IP mappings (user names in connection events).
-- [ ] The realm downloads the groups referenced in access rules (no realm or user mismatches).
-- [ ] The secondary agent takes over when the primary is unavailable.
-- [ ] The agent host meets the security requirements in the guide.
+The verification checklist for this lab is in lesson 7.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m07-04).
