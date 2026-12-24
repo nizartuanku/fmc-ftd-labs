@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The device runs Snort 3 and the deployment shows no license warning.
-- [ ] Test traffic is logged.
-- [ ] EVE columns show a process name for each tool.
-- [ ] No legitimate application was blocked; any false block is handled with an exception rule, not a lower global threshold.
+The verification checklist for this lab is in lesson 16.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-02).

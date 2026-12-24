@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| EVE columns are empty | Snort 2, no IPS license or logging disabled | Check the inspection engine, the license and the rule logging |
-| Traffic is not classified | The traffic is tunnelled or encapsulated | EVE cannot see inside encapsulated traffic |
-| A legitimate tool is blocked | Its fingerprint scores above the threshold | Add an EVE exception rule for the process or destination |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 16.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-02).
