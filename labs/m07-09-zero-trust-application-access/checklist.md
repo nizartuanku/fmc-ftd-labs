@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] `show running-config zero-trust` on the threat defense shows the deployed configuration.
-- [ ] `show zero-trust` shows sessions and statistics after a test login.
-- [ ] `show counters protocol zero_trust` shows counters increasing during tests.
-- [ ] Connection events include the Zero Trust Application field, and the Zero Trust dashboard lists top applications and users.
-- [ ] Unpublished internal hosts are not reachable from the client.
+The verification checklist for this lab is in lesson 7.9 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m07-09).
