@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The integration shows enabled for the correct region and tenant.
-- [ ] Only one path sends each event type (direct or syslog).
-- [ ] The test event appears in SSE.
-- [ ] The promoted event appears in XDR.
+The verification checklist for this lab is in lesson 16.8 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-08).
