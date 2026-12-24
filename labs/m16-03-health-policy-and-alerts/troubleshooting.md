@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| No data for a device | No health policy deployed to it | Apply and deploy a health policy |
-| A module shows no data after an upgrade | New modules were not reapplied | Reapply the health policy |
-| Status changes but nobody is notified | No health monitor alert or broken alert response | Check Monitor Alerts and the response target |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 16.3 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-03).
