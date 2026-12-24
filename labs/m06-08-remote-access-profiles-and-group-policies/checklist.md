@@ -1,10 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Profiles are bound to the internet-facing interface.
-- [ ] Each profile assigns addresses from the intended source (pool, DHCP or AAA).
-- [ ] The authentication server is reachable and answers.
-- [ ] `show vpn-sessiondb anyconnect` shows the expected profile, group policy and address.
-- [ ] Access control rules and the NAT exemption cover every pool.
-- [ ] The configuration was deployed to the device.
+The verification checklist for this lab is in lesson 6.8 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m06-08).
