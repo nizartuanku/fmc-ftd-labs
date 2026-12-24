@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| No file events appear | The policy is not attached to an allow rule, or was not deployed | Attach it to an Allow rule and deploy |
-| Malware actions are unavailable | The Malware Defense license is missing | Assign the license to the device |
-| Archive inspection does nothing | The file policy has no file rules | Add at least one file rule |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 9.1 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m09-01).
