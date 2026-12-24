@@ -1,10 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The device was standalone, on a static Management IP and not onboarded by zero-touch provisioning.
-- [ ] The configuration to rebuild was recorded before the conversion.
-- [ ] `show system detail` shows the multi-instance (container) deploy mode.
-- [ ] Each instance has a unique management IP on the shared Management interface.
-- [ ] Each data interface is assigned to only one instance, and data-sharing interfaces are used only where allowed.
-- [ ] Each instance registered to the management center as its own device.
+The verification checklist for this lab is in lesson 12.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m12-04).
