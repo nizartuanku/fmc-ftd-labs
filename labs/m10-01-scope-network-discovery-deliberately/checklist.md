@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Monitored networks match the subnets you are responsible for.
-- [ ] Port exclusions cover only high-volume, low-value traffic.
-- [ ] Discovery is limited to the intended zones.
-- [ ] Policy changes are deployed in a maintenance window.
-- [ ] The network map shows the expected hosts after deployment.
+The verification checklist for this lab is in lesson 10.1 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m10-01).
