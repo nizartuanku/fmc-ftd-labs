@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] `show cluster info` shows one control node and the expected data nodes.
-- [ ] `show cluster info health` shows healthy nodes and interfaces.
-- [ ] Cluster Live Status shows all nodes in sync.
-- [ ] Only one data interface type is used in the cluster.
-- [ ] After a control-node failover, the main cluster IP is reachable on the new control node.
+The verification checklist for this lab is in lesson 13.2 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m13-02).
