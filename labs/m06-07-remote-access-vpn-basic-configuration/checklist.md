@@ -1,10 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Secure Client on the endpoint shows connected and an address from the pool.
-- [ ] `show vpn-sessiondb anyconnect` lists the user.
-- [ ] A ping or app test to the internal server works.
-- [ ] The access control rule for the VPN pool is hit.
-- [ ] `show nat detail` shows the identity NAT rule hit counts increasing.
-- [ ] Internal names resolve through the group policy DNS.
+The verification checklist for this lab is in lesson 6.7 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m06-07).
