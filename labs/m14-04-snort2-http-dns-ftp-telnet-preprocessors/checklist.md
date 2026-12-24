@@ -1,9 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The device inspection engine is Snort 2 for these settings.
-- [ ] Custom NAP changes are committed, not left as unsaved changes.
-- [ ] HTTP Inspect, DNS and FTP/Telnet are enabled only where needed.
-- [ ] Inline Mode is enabled and the device is deployed inline if you expect normalization or drops.
-- [ ] The NAP is assigned and deployed; intrusion events show the expected rule hits.
+The verification checklist for this lab is in lesson 14.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m14-04).
