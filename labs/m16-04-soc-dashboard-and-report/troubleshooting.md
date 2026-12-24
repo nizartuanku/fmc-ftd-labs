@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| Widgets are empty | No events in the time range or logging is off | Widen the time range and check rule logging |
-| A widget is shaded red | The widget query is too expensive | Remove or narrow the widget |
-| Report cannot be emailed | No mail relay host configured | Configure the mail relay host first |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 16.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-04).

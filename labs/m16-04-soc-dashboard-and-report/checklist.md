@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] Widgets show data.
-- [ ] No Custom Analysis widget is shaded red.
-- [ ] Each report section previews without a warning.
-- [ ] The PDF covers the intended time window.
+The verification checklist for this lab is in lesson 16.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-04).
