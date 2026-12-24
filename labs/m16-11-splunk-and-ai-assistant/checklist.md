@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The eStreamer client exists and its certificate is installed in the Splunk input.
-- [ ] Events appear in the configured index.
-- [ ] The Data Integrity dashboard shows the input healthy.
-- [ ] The AI Assistant icon appears in the management center menu bar.
+The verification checklist for this lab is in lesson 16.11 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-11).
