@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| A change does not take effect | A higher layer overrides it | Check the layer order and the setting in each layer |
-| Recommendations enable nothing useful | Network discovery has no host data | Let discovery collect hosts first |
-| Another policy changed unexpectedly | A shared layer was edited | Check which policies share the layer before editing |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 8.7 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m08-07).
