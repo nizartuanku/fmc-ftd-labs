@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] You can state where each manager runs and how many devices it manages.
-- [ ] You confirmed that the FMC-managed device is not configured locally.
-- [ ] You know the threat defense versions cloud-delivered FMC supports.
-- [ ] Your decision table names one manager per scenario with a reason.
+The verification checklist for this lab is in lesson 16.7 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-07).
