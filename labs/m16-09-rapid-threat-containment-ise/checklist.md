@@ -1,8 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The management center shows as a connected pxGrid client in ISE.
-- [ ] The remediation instance exists with logging enabled.
-- [ ] The correlation policy is active and uses the remediation.
-- [ ] The remediation status event shows success and ISE shows the endpoint quarantined.
+The verification checklist for this lab is in lesson 16.9 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-09).

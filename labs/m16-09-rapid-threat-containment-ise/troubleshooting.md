@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| Remediation status shows failure | pxGrid is down or ISE has no ANC policy | Check the pxGrid client status and ANC configuration |
-| Nothing happens | The correlation policy is inactive or the rule does not match | Check the policy slider and rule conditions |
-| ISE-PIC deployment | ISE-PIC cannot perform EPS remediations | Use a full ISE deployment |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 16.9 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m16-09).
