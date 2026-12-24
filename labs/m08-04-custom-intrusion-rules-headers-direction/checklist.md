@@ -1,10 +1,3 @@
 # Verification checklist
 
-Work through this after the test steps. Do not assume it works: confirm each item.
-
-- [ ] The engine version was checked before writing the rule.
-- [ ] Header fields (action, protocol, addresses, ports, direction) match the intended traffic only.
-- [ ] Message, classification and a local SID are set.
-- [ ] The rule is enabled in the intrusion policy and the policy is deployed.
-- [ ] A safe test triggers the event, with packet data visible in the management center.
-- [ ] `->` is used unless both directions are really needed.
+The verification checklist for this lab is in lesson 8.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m08-04).

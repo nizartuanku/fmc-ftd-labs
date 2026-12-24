@@ -1,10 +1,3 @@
 # Troubleshooting
 
-| Symptom | Likely cause | What to check |
-|---|---|---|
-| The rule never fires | It is saved but not enabled in the intrusion policy, or the policy was not deployed | Enable it with the normal state or action and deploy |
-| Too many false positives | The header is too broad (any ports or both directions) | Narrow the ports and use the one-way direction |
-| The event has no packet data | Transfer Packets is disabled | Enable it in the device's general settings |
-
----
-*Always confirm behavior against the guide for your exact FMC/FTD version.*
+The troubleshooting table for this lab is in lesson 8.4 of the [Cisco Secure Firewall (FMC & FTD) Study Pack](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=fmc-pack-m08-04).
