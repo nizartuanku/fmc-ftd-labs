@@ -1,6 +1,6 @@
 # 300-710 SNCF exam checklist (v1.2)
 
-Every topic in the official Cisco 300-710 v1.2 exam outline, mapped to the free hands-on lab in this
+Every topic in the official Cisco 300-710 v1.2 exam outline, mapped to the free lab scenario in this
 repository that practices it. Tick a box when you can do the task without notes.
 
 **Lab coverage: 33 of 39 topics.** Topics marked *no lab yet* are on the list for new labs.
